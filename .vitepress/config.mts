@@ -17,6 +17,7 @@ export default defineConfig({
                 items: [
                     { text: '项目首页', link: '/' },
                     { text: '第一章：Go语言入门', link: '/content/introduction' },
+                    { text: '第二章：变量和常量', link: 'content/variables-constants' }
                 ]
             }
         ],
