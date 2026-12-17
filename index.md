@@ -1,5 +1,5 @@
 ---
-title: Go 语言学习笔记。
+title: Go 语言学习笔记
 titleTemplate: false
 description: 通过总结一些有关Go编程语言相关的知识，学会用Go语言独立开发出完整项目，展示自己汇总的知识供自己复习的同时，希望能够帮助到浏览这个学习笔记网站的人。
 ---

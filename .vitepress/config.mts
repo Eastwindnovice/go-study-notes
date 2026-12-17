@@ -18,7 +18,12 @@ export default defineConfig({
                     { text: '项目首页', link: '/' },
                     { text: '第一章：Go语言入门', link: 'content/introduction' },
                     { text: '第二章：变量和常量', link: 'content/variables-constants' },
-                    { text: '第三章：数据类型', link: 'content/data-types' }
+                    { text: '第三章：数据类型', link: 'content/data-types' },
+                    { text: '第四章：命令和文档', link: 'content/commands-docs' },
+                    { text: '第五章：数组', link: 'content/arrays' },
+                    { text: '第六章：切片', link: 'content/slices' },
+                    { text: '第七章: 字符串', link: 'content/strings' },
+                    { text: '第八章：映射', link: 'content/maps' },
                 ]
             }
         ],
