@@ -24,6 +24,11 @@ export default defineConfig({
                     { text: '第六章：切片', link: 'content/slices' },
                     { text: '第七章: 字符串', link: 'content/strings' },
                     { text: '第八章：映射', link: 'content/maps' },
+                    { text: '第九章：结构体', link: 'content/structs' },
+                    { text: '第十章：条件', link: 'content/conditionals' },
+                    { text: '第十一章：循环', link: 'content/loops' },
+                    { text: '第十二章：函数', link: 'content/functions' },
+                    { text: '第十三章：指针', link: 'content/pointers' }
                 ]
             }
         ],
