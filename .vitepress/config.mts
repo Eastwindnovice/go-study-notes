@@ -28,7 +28,12 @@ export default defineConfig({
                     { text: '第十章：条件', link: 'content/conditionals' },
                     { text: '第十一章：循环', link: 'content/loops' },
                     { text: '第十二章：函数', link: 'content/functions' },
-                    { text: '第十三章：指针', link: 'content/pointers' }
+                    { text: '第十三章：指针', link: 'content/pointers' },
+                    { text: '第十四章：方法vs函数', link: 'content/methods-vs-functions' },
+                    { text: '第十五章：指针接收器', link: 'content/pointer-receivers' },
+                    { text: '第十六章：值接收器', link: 'content/value-receivers' },
+                    { text: '第十七章：接口', link: 'content/interfaces' },
+                    { text: '第十八章：泛型', link: 'content/generics' }
                 ]
             }
         ],
